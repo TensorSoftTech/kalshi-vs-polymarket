@@ -1,0 +1,23 @@
+{
+ "paired_markets_used": 2408,
+ "mean_abs_gap": 0.0795,
+ "mean_signed_gap_k_minus_pm": 0.0197,
+ "gap_stdev": 0.1248,
+ "brier_kalshi": 0.20864,
+ "brier_pm": 0.21091,
+ "pct_gap_over_3c": 64.0,
+ "dropped_zero_or_unit_prices": 32,
+ "kalshi_gameday_open_proxy_n": 247,
+ "adjusted": {
+  "rule": "drop one-sided games and games where either venue's pair sums outside 1\u00b10.1; Kalshi pair scaled to sum to 1",
+  "games_total": 1211,
+  "games_dropped_one_sided": 14,
+  "games_dropped_pair_sum": 99,
+  "prices_used": 2196,
+  "brier_kalshi": 0.20437,
+  "brier_pm": 0.21142,
+  "median_abs_gap": 0.0425,
+  "mean_abs_gap": 0.0703
+ },
+ "median_abs_gap": 0.045
+}

@@ -1,0 +1,77 @@
+{
+  "fills_sample": 2360070,
+  "labeled_fills": 1373588,
+  "label_coverage_pct_fills": 58.2,
+  "labeled_stake_sample": 87152395.03,
+  "all_stake_sample": 136188535.74,
+  "label_coverage_pct_dollars": 63.99,
+  "gross_edge_pct_labeled": -1.902,
+  "scaled_labeled_stake_usd": 44622026256.61,
+  "scaled_pnl_usd": -848579472.61,
+  "tickers_needed": 715512,
+  "tickers_labeled": 454705,
+  "unlabeled_2026_stake_sample_by_cat": {
+    "Sports": 19421254.67,
+    "Crypto": 14014109.37,
+    "Exotics": 5831794.47,
+    "Elections": 447328.96,
+    "Commodities": 414053.99,
+    "Mentions": 257560.11,
+    "Climate and Weather": 235211.95,
+    "Politics": 174740.22,
+    "Entertainment": 171301.75,
+    "Financials": 112209.37,
+    "Economics": 65690.66,
+    "Science and Technology": 51551.72,
+    "Companies": 974.72,
+    "World": 18.96,
+    "Social": 10.22
+  },
+  "by_band_edge": {
+    "a <5c": {
+      "win_rate_dollar": 0.0202,
+      "edge_pct": -24.88,
+      "stake_sample": 765642.27,
+      "stake_x512": 392008841.55
+    },
+    "b 5-20c": {
+      "win_rate_dollar": 0.1161,
+      "edge_pct": -10.92,
+      "stake_sample": 3991713.31,
+      "stake_x512": 2043757215.23
+    },
+    "c 20-40c": {
+      "win_rate_dollar": 0.2924,
+      "edge_pct": -4.99,
+      "stake_sample": 9556009.74,
+      "stake_x512": 4892676989.04
+    },
+    "d 40-60c": {
+      "win_rate_dollar": 0.4952,
+      "edge_pct": -1.8,
+      "stake_sample": 21794883.95,
+      "stake_x512": 11158980579.99
+    },
+    "e 60-80c": {
+      "win_rate_dollar": 0.6916,
+      "edge_pct": -0.27,
+      "stake_sample": 19087114.76,
+      "stake_x512": 9772602756.61
+    },
+    "f 80-95c": {
+      "win_rate_dollar": 0.8725,
+      "edge_pct": -0.51,
+      "stake_sample": 18466272.23,
+      "stake_x512": 9454731384.0
+    },
+    "g 95c+": {
+      "win_rate_dollar": 0.9747,
+      "edge_pct": -0.12,
+      "stake_sample": 13490758.77,
+      "stake_x512": 6907268490.19
+    }
+  },
+  "sports_edge_pct": -1.692,
+  "sports_stake_x512": 34906603468.52,
+  "sports_pnl_x512": -590673499.88
+}

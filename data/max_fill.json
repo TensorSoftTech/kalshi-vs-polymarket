@@ -1,0 +1,15 @@
+{
+  "max_stake_usd": 3096544.77,
+  "best": {
+    "day": "2025-11-05",
+    "ticker": "KXMAYORNYCPARTY-25-D",
+    "trade_id": "0ccc8093-7900-7614-15df-c21663deb296",
+    "contracts": 3127823.0,
+    "yes_price": 0.99,
+    "side": "yes",
+    "stake_usd": 3096544.77
+  },
+  "fills_seen": 2687862754,
+  "elapsed_s": 1471.1,
+  "note": "max taker notional per fill row across kalshi_trades_s*.jsonl.gz; window < 2026-09-17; not trade_id-deduped (dup windows can only raise max if a row repeats)"
+}

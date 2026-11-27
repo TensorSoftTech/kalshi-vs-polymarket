@@ -1,0 +1,9 @@
+chart,source_csv,derivation
+chart_volume_leaderboard.svg,weekly_venue_category.csv,sum usd by venue per quarter
+chart_sports_weekly.svg,weekly_sport_league.csv,weekly sports usd by venue
+chart_top_leagues.svg,weekly_sport_league.csv,lifetime sum per league per venue
+chart_taker_pnl_bands.svg,taker_pnl_bands.csv,"sports pnl_pct by band; DOLLAR STAKES INFLATED — rebuild required"
+chart_market_lifespans.svg,kalshi_market_lifespans.csv,first-to-last traded day per market, all 52.7M markets
+chart_hour_of_day.svg,hourly_curve.csv,taker usd by UTC hour -> ET from raw tape
+chart_family_growth.svg,family_growth.csv,monthly usd by venue category
+chart_calibration.svg,calibration_bands.csv,"dollar-weighted win rate vs price paid mid; 1/512 labeled sample; selection-biased"

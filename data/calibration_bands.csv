@@ -1,0 +1,8 @@
+band,price_mid,observed_win_rate_dollar,implied_gross_return_dollar,stake_usd_x512,note
+a <5c,0.025,0.0202,-0.2488,392008841.55,official settlement labels on 1/512 sample; dollar-weighted
+b 5-20c,0.125,0.1161,-0.1092,2043757215.23,official settlement labels on 1/512 sample; dollar-weighted
+c 20-40c,0.3,0.2924,-0.0499,4892676989.04,official settlement labels on 1/512 sample; dollar-weighted
+d 40-60c,0.5,0.4952,-0.018,11158980579.99,official settlement labels on 1/512 sample; dollar-weighted
+e 60-80c,0.7,0.6916,-0.0027,9772602756.61,official settlement labels on 1/512 sample; dollar-weighted
+f 80-95c,0.875,0.8725,-0.0051,9454731384.0,official settlement labels on 1/512 sample; dollar-weighted
+g 95c+,0.975,0.9747,-0.0012,6907268490.19,official settlement labels on 1/512 sample; dollar-weighted

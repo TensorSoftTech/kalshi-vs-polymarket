@@ -1,0 +1,1018 @@
+month,venue,category,usd_on_yes_side,usd_on_no_side
+2021-01,kalshi,Sports,39,6
+2021-08,kalshi,Climate and Weather,127937,202076
+2021-08,kalshi,Economics,27463,31162
+2021-08,kalshi,Entertainment,20555,16792
+2021-08,kalshi,Health,119526,104219
+2021-08,kalshi,Politics,37778,39719
+2021-08,kalshi,Transportation,32977,78047
+2021-08,kalshi,World,131244,136953
+2021-09,kalshi,Climate and Weather,188534,159504
+2021-09,kalshi,Economics,17659,31105
+2021-09,kalshi,Entertainment,15058,3535
+2021-09,kalshi,Health,64085,82319
+2021-09,kalshi,Politics,24744,82583
+2021-09,kalshi,Transportation,39928,38335
+2021-09,kalshi,World,32495,31119
+2021-10,kalshi,Climate and Weather,97381,119095
+2021-10,kalshi,Economics,33929,14645
+2021-10,kalshi,Entertainment,5427,7261
+2021-10,kalshi,Health,69567,63512
+2021-10,kalshi,Politics,96158,197204
+2021-10,kalshi,Science and Technology,5124,2487
+2021-10,kalshi,Transportation,31066,36847
+2021-10,kalshi,World,9716,16727
+2021-11,kalshi,Climate and Weather,122471,113535
+2021-11,kalshi,Economics,43025,40205
+2021-11,kalshi,Entertainment,5772,22186
+2021-11,kalshi,Health,104995,130525
+2021-11,kalshi,Politics,172550,305489
+2021-11,kalshi,Science and Technology,15147,27935
+2021-11,kalshi,Transportation,27657,43125
+2021-11,kalshi,World,2889,17086
+2021-12,kalshi,Climate and Weather,141374,149495
+2021-12,kalshi,Economics,45763,48147
+2021-12,kalshi,Entertainment,5650,13758
+2021-12,kalshi,Health,558756,207985
+2021-12,kalshi,Politics,110721,202922
+2021-12,kalshi,Science and Technology,17866,16987
+2021-12,kalshi,Transportation,23058,27990
+2021-12,kalshi,World,4792,41702
+2022-01,kalshi,Climate and Weather,176911,193558
+2022-01,kalshi,Economics,99936,71906
+2022-01,kalshi,Entertainment,12723,78776
+2022-01,kalshi,Financials,3403,2912
+2022-01,kalshi,Health,371973,347020
+2022-01,kalshi,Politics,79951,106156
+2022-01,kalshi,Science and Technology,9597,22908
+2022-01,kalshi,Transportation,11795,17800
+2022-01,kalshi,World,11125,22757
+2022-02,kalshi,Climate and Weather,121426,106001
+2022-02,kalshi,Economics,140858,133712
+2022-02,kalshi,Entertainment,24496,29862
+2022-02,kalshi,Financials,16203,11176
+2022-02,kalshi,Health,178578,151355
+2022-02,kalshi,Politics,132490,177136
+2022-02,kalshi,Science and Technology,648,3416
+2022-02,kalshi,Transportation,16466,7891
+2022-02,kalshi,World,3050,12138
+2022-03,kalshi,Climate and Weather,103829,119706
+2022-03,kalshi,Economics,280632,243371
+2022-03,kalshi,Entertainment,88235,107968
+2022-03,kalshi,Financials,12533,4565
+2022-03,kalshi,Health,103772,109094
+2022-03,kalshi,Politics,43572,80249
+2022-03,kalshi,Science and Technology,347,2052
+2022-03,kalshi,Transportation,18839,6901
+2022-03,kalshi,World,4342,10377
+2022-04,kalshi,?,28,1163
+2022-04,kalshi,Climate and Weather,139636,157406
+2022-04,kalshi,Economics,253018,184964
+2022-04,kalshi,Entertainment,21506,55471
+2022-04,kalshi,Financials,126446,167430
+2022-04,kalshi,Health,111118,80940
+2022-04,kalshi,Politics,45768,105338
+2022-04,kalshi,Science and Technology,230,164
+2022-04,kalshi,Transportation,10617,6817
+2022-04,kalshi,World,72070,39543
+2022-05,kalshi,?,76,878
+2022-05,kalshi,Climate and Weather,130676,308839
+2022-05,kalshi,Economics,282158,272318
+2022-05,kalshi,Entertainment,2227,7825
+2022-05,kalshi,Financials,470844,1840464
+2022-05,kalshi,Health,118159,88050
+2022-05,kalshi,Politics,68773,284370
+2022-05,kalshi,Science and Technology,87,1919
+2022-05,kalshi,Transportation,10672,11162
+2022-05,kalshi,World,42873,17577
+2022-06,kalshi,?,117,1061
+2022-06,kalshi,Climate and Weather,145992,371342
+2022-06,kalshi,Economics,479258,420854
+2022-06,kalshi,Entertainment,2461,31
+2022-06,kalshi,Financials,546007,2078388
+2022-06,kalshi,Health,46207,70595
+2022-06,kalshi,Politics,61159,166344
+2022-06,kalshi,Science and Technology,353,2070
+2022-06,kalshi,Transportation,9808,6543
+2022-06,kalshi,World,63548,11348
+2022-07,kalshi,?,364,1535
+2022-07,kalshi,Climate and Weather,102305,251005
+2022-07,kalshi,Economics,541186,618221
+2022-07,kalshi,Financials,494679,1528192
+2022-07,kalshi,Health,49104,100883
+2022-07,kalshi,Politics,65863,184721
+2022-07,kalshi,Science and Technology,490,2102
+2022-07,kalshi,Transportation,36949,45737
+2022-07,kalshi,World,8924,2572
+2022-08,kalshi,?,1302,5704
+2022-08,kalshi,Climate and Weather,141839,363216
+2022-08,kalshi,Economics,339486,411793
+2022-08,kalshi,Financials,898444,2377363
+2022-08,kalshi,Health,15596,118912
+2022-08,kalshi,Politics,172008,340099
+2022-08,kalshi,Science and Technology,810,2717
+2022-08,kalshi,Transportation,23769,65381
+2022-08,kalshi,World,2138,7496
+2022-09,kalshi,?,663,2531
+2022-09,kalshi,Climate and Weather,183141,373714
+2022-09,kalshi,Economics,511208,392101
+2022-09,kalshi,Financials,707165,1938119
+2022-09,kalshi,Health,5484,41803
+2022-09,kalshi,Politics,43656,256872
+2022-09,kalshi,Science and Technology,524,4047
+2022-09,kalshi,Transportation,2585,10749
+2022-09,kalshi,World,683,5672
+2022-10,kalshi,?,752,907
+2022-10,kalshi,Climate and Weather,127429,311173
+2022-10,kalshi,Economics,431667,346735
+2022-10,kalshi,Financials,662289,1952797
+2022-10,kalshi,Health,6968,53387
+2022-10,kalshi,Politics,36655,181817
+2022-10,kalshi,Science and Technology,67,1536
+2022-10,kalshi,Transportation,5576,4890
+2022-10,kalshi,World,1346,2694
+2022-11,kalshi,?,302,2962
+2022-11,kalshi,Climate and Weather,150216,336158
+2022-11,kalshi,Economics,300687,402695
+2022-11,kalshi,Financials,623763,1463979
+2022-11,kalshi,Health,3565,72257
+2022-11,kalshi,Politics,34793,194264
+2022-11,kalshi,Science and Technology,422,492
+2022-11,kalshi,Transportation,6704,26617
+2022-11,kalshi,World,744,7296
+2022-12,kalshi,?,382,904
+2022-12,kalshi,Climate and Weather,114918,339793
+2022-12,kalshi,Economics,276540,397789
+2022-12,kalshi,Financials,609353,1184881
+2022-12,kalshi,Health,2405,30379
+2022-12,kalshi,Politics,41222,167225
+2022-12,kalshi,Science and Technology,134,944
+2022-12,kalshi,Transportation,3155,20467
+2022-12,kalshi,World,2266,1694
+2023-01,kalshi,?,260,3831
+2023-01,kalshi,Climate and Weather,104124,288175
+2023-01,kalshi,Economics,197250,285161
+2023-01,kalshi,Entertainment,9182,19715
+2023-01,kalshi,Financials,442562,726111
+2023-01,kalshi,Health,1025,18433
+2023-01,kalshi,Politics,61120,163577
+2023-01,kalshi,Science and Technology,243,1054
+2023-01,kalshi,Transportation,1951,11126
+2023-01,kalshi,World,828,3509
+2023-02,kalshi,?,29,1951
+2023-02,kalshi,Climate and Weather,64441,227660
+2023-02,kalshi,Economics,271305,324601
+2023-02,kalshi,Entertainment,13491,66467
+2023-02,kalshi,Financials,438976,1046813
+2023-02,kalshi,Health,84,3437
+2023-02,kalshi,Politics,11059,42211
+2023-02,kalshi,Science and Technology,99,379
+2023-02,kalshi,Transportation,4572,2258
+2023-02,kalshi,World,330,343
+2023-03,kalshi,?,90,340
+2023-03,kalshi,Climate and Weather,79024,232901
+2023-03,kalshi,Economics,460409,637454
+2023-03,kalshi,Entertainment,29526,57127
+2023-03,kalshi,Financials,1072649,2737160
+2023-03,kalshi,Health,407,1603
+2023-03,kalshi,Politics,20546,57753
+2023-03,kalshi,Science and Technology,53,1287
+2023-03,kalshi,Transportation,26126,24295
+2023-03,kalshi,World,266,837
+2023-04,kalshi,?,312,713
+2023-04,kalshi,Climate and Weather,75979,235046
+2023-04,kalshi,Companies,440,1379
+2023-04,kalshi,Economics,474634,453699
+2023-04,kalshi,Financials,900094,2748915
+2023-04,kalshi,Health,270,1408
+2023-04,kalshi,Politics,32006,73029
+2023-04,kalshi,Science and Technology,187,2831
+2023-04,kalshi,Transportation,2278,144
+2023-04,kalshi,World,15,124
+2023-05,kalshi,?,401,5365
+2023-05,kalshi,Climate and Weather,48740,135814
+2023-05,kalshi,Companies,262,2403
+2023-05,kalshi,Economics,639754,730904
+2023-05,kalshi,Financials,1486987,4781094
+2023-05,kalshi,Health,196,3880
+2023-05,kalshi,Politics,310621,255305
+2023-05,kalshi,Science and Technology,71,187
+2023-05,kalshi,Transportation,2505,640
+2023-05,kalshi,World,173,553
+2023-06,kalshi,?,960,2494
+2023-06,kalshi,Climate and Weather,70312,195823
+2023-06,kalshi,Companies,116,774
+2023-06,kalshi,Economics,340107,648907
+2023-06,kalshi,Entertainment,484,570
+2023-06,kalshi,Financials,1699094,5885169
+2023-06,kalshi,Health,165,1207
+2023-06,kalshi,Politics,173217,250510
+2023-06,kalshi,Science and Technology,78,4039
+2023-06,kalshi,Transportation,3316,104
+2023-06,kalshi,World,2386,2338
+2023-07,kalshi,?,568,1873
+2023-07,kalshi,Climate and Weather,89963,232795
+2023-07,kalshi,Companies,26,607
+2023-07,kalshi,Economics,496506,475928
+2023-07,kalshi,Entertainment,5687,6606
+2023-07,kalshi,Financials,1768805,4402546
+2023-07,kalshi,Health,427,2308
+2023-07,kalshi,Politics,33480,70673
+2023-07,kalshi,Science and Technology,37,1330
+2023-07,kalshi,Transportation,4535,4643
+2023-07,kalshi,World,31,117
+2023-08,kalshi,?,1243,3824
+2023-08,kalshi,Climate and Weather,96517,285020
+2023-08,kalshi,Companies,68,1335
+2023-08,kalshi,Economics,368027,403860
+2023-08,kalshi,Entertainment,4613,5004
+2023-08,kalshi,Financials,1570150,4443452
+2023-08,kalshi,Health,5517,8229
+2023-08,kalshi,Politics,50765,96556
+2023-08,kalshi,Science and Technology,16015,98122
+2023-08,kalshi,Transportation,6641,4210
+2023-08,kalshi,World,14,185
+2023-09,kalshi,?,2125,22982
+2023-09,kalshi,Climate and Weather,118954,209234
+2023-09,kalshi,Companies,48,2829
+2023-09,kalshi,Economics,355863,382521
+2023-09,kalshi,Entertainment,3010,2914
+2023-09,kalshi,Financials,1304465,3713750
+2023-09,kalshi,Health,3708,2713
+2023-09,kalshi,Politics,213169,186340
+2023-09,kalshi,Science and Technology,2121,8082
+2023-09,kalshi,Transportation,6097,7427
+2023-09,kalshi,World,3,52
+2023-10,kalshi,?,697,17610
+2023-10,kalshi,Climate and Weather,114211,202957
+2023-10,kalshi,Companies,293,1123
+2023-10,kalshi,Economics,270646,248611
+2023-10,kalshi,Entertainment,4770,9680
+2023-10,kalshi,Financials,2239911,5550519
+2023-10,kalshi,Health,1193,2636
+2023-10,kalshi,Politics,84655,302603
+2023-10,kalshi,Science and Technology,1509,4217
+2023-10,kalshi,Transportation,5659,1900
+2023-10,kalshi,World,306,6
+2023-11,kalshi,?,155,14158
+2023-11,kalshi,Climate and Weather,85050,215894
+2023-11,kalshi,Companies,30028,32257
+2023-11,kalshi,Economics,735591,416992
+2023-11,kalshi,Entertainment,6913,14741
+2023-11,kalshi,Financials,1643006,5258414
+2023-11,kalshi,Health,1176,6404
+2023-11,kalshi,Politics,52939,141823
+2023-11,kalshi,Science and Technology,2931,14317
+2023-11,kalshi,Transportation,3876,2923
+2023-11,kalshi,World,214,382
+2023-12,kalshi,?,785,2520
+2023-12,kalshi,Climate and Weather,97117,169755
+2023-12,kalshi,Companies,4516,13318
+2023-12,kalshi,Economics,444286,417485
+2023-12,kalshi,Entertainment,39500,63185
+2023-12,kalshi,Financials,1626104,4294937
+2023-12,kalshi,Health,341,9352
+2023-12,kalshi,Politics,121657,104135
+2023-12,kalshi,Science and Technology,2984,5474
+2023-12,kalshi,Transportation,3277,1627
+2023-12,kalshi,World,1940,3278
+2024-01,kalshi,?,625,4102
+2024-01,kalshi,Climate and Weather,154948,278439
+2024-01,kalshi,Companies,21769,31931
+2024-01,kalshi,Economics,636991,649464
+2024-01,kalshi,Entertainment,95592,131623
+2024-01,kalshi,Financials,1867656,4158463
+2024-01,kalshi,Health,2168,2094
+2024-01,kalshi,Politics,107649,158127
+2024-01,kalshi,Science and Technology,9319,15607
+2024-01,kalshi,Transportation,21668,12559
+2024-01,kalshi,World,5920,21462
+2024-02,kalshi,?,172,1108
+2024-02,kalshi,Climate and Weather,224286,273323
+2024-02,kalshi,Companies,15476,43522
+2024-02,kalshi,Economics,623143,672049
+2024-02,kalshi,Entertainment,156353,163122
+2024-02,kalshi,Financials,2146177,4677501
+2024-02,kalshi,Health,4704,2564
+2024-02,kalshi,Politics,34649,112478
+2024-02,kalshi,Science and Technology,5481,10358
+2024-02,kalshi,Transportation,7543,5294
+2024-02,kalshi,World,1277,16828
+2024-03,kalshi,?,672,2394
+2024-03,kalshi,Climate and Weather,161866,255989
+2024-03,kalshi,Companies,85978,88224
+2024-03,kalshi,Crypto,48875,69939
+2024-03,kalshi,Economics,858588,1033366
+2024-03,kalshi,Entertainment,205305,159773
+2024-03,kalshi,Financials,2696197,10728750
+2024-03,kalshi,Health,3985,2941
+2024-03,kalshi,Politics,47589,134920
+2024-03,kalshi,Science and Technology,25718,22156
+2024-03,kalshi,Transportation,34027,11258
+2024-03,kalshi,World,1330,8773
+2024-04,kalshi,?,33,478
+2024-04,kalshi,Climate and Weather,162466,232381
+2024-04,kalshi,Companies,76153,103496
+2024-04,kalshi,Crypto,165811,215848
+2024-04,kalshi,Economics,886279,945375
+2024-04,kalshi,Elections,2617,3257
+2024-04,kalshi,Entertainment,302201,226701
+2024-04,kalshi,Financials,2341872,12170738
+2024-04,kalshi,Health,4121,5264
+2024-04,kalshi,Politics,52541,66072
+2024-04,kalshi,Science and Technology,42654,35872
+2024-04,kalshi,Transportation,11783,13696
+2024-04,kalshi,World,924,5149
+2024-05,kalshi,?,913,1540
+2024-05,kalshi,Climate and Weather,130322,240125
+2024-05,kalshi,Companies,48418,83365
+2024-05,kalshi,Crypto,367512,275993
+2024-05,kalshi,Economics,971849,1190991
+2024-05,kalshi,Elections,13674,20268
+2024-05,kalshi,Entertainment,426234,373249
+2024-05,kalshi,Financials,1991448,11108680
+2024-05,kalshi,Health,1480,6791
+2024-05,kalshi,Politics,65708,88590
+2024-05,kalshi,Science and Technology,21630,28133
+2024-05,kalshi,Transportation,19060,13668
+2024-05,kalshi,World,560,6133
+2024-06,kalshi,?,713,1663
+2024-06,kalshi,Climate and Weather,176185,359218
+2024-06,kalshi,Companies,57408,60285
+2024-06,kalshi,Crypto,362408,1463474
+2024-06,kalshi,Economics,970485,1076016
+2024-06,kalshi,Elections,32730,71100
+2024-06,kalshi,Entertainment,402757,412961
+2024-06,kalshi,Financials,1827473,10686057
+2024-06,kalshi,Health,4046,10715
+2024-06,kalshi,Politics,200935,180453
+2024-06,kalshi,Science and Technology,15635,15007
+2024-06,kalshi,Transportation,19593,15395
+2024-06,kalshi,World,3014,2604
+2024-07,kalshi,?,502,693
+2024-07,kalshi,Climate and Weather,303860,517470
+2024-07,kalshi,Companies,39021,60883
+2024-07,kalshi,Crypto,533201,549832
+2024-07,kalshi,Economics,1034843,1360684
+2024-07,kalshi,Elections,51113,136989
+2024-07,kalshi,Entertainment,350592,330358
+2024-07,kalshi,Financials,2431689,8201395
+2024-07,kalshi,Health,8727,9351
+2024-07,kalshi,Politics,58732,169867
+2024-07,kalshi,Science and Technology,16141,19611
+2024-07,kalshi,Transportation,30044,21768
+2024-07,kalshi,World,172,7157
+2024-08,kalshi,?,1189,3517
+2024-08,kalshi,Climate and Weather,386563,579881
+2024-08,kalshi,Companies,21237,46135
+2024-08,kalshi,Crypto,438535,458126
+2024-08,kalshi,Economics,1207416,949343
+2024-08,kalshi,Elections,68352,260442
+2024-08,kalshi,Entertainment,283176,289280
+2024-08,kalshi,Financials,2806318,3253596
+2024-08,kalshi,Health,5191,5950
+2024-08,kalshi,Politics,27909,83357
+2024-08,kalshi,Science and Technology,21994,18841
+2024-08,kalshi,Transportation,13202,10064
+2024-08,kalshi,World,690,5905
+2024-09,kalshi,?,82,2503
+2024-09,kalshi,Climate and Weather,303741,561071
+2024-09,kalshi,Companies,21554,52381
+2024-09,kalshi,Crypto,525816,481677
+2024-09,kalshi,Economics,1133325,1358844
+2024-09,kalshi,Elections,141020,261565
+2024-09,kalshi,Entertainment,231430,225625
+2024-09,kalshi,Financials,1784571,2381005
+2024-09,kalshi,Health,3063,6720
+2024-09,kalshi,Politics,21244,53536
+2024-09,kalshi,Science and Technology,8228,33555
+2024-09,kalshi,Transportation,12803,12749
+2024-09,kalshi,World,230,8584
+2024-10,kalshi,?,174,2208
+2024-10,kalshi,Climate and Weather,365769,530345
+2024-10,kalshi,Commodities,19,0
+2024-10,kalshi,Companies,45799,59859
+2024-10,kalshi,Crypto,898298,885732
+2024-10,kalshi,Economics,448772,574663
+2024-10,kalshi,Elections,55304144,65242218
+2024-10,kalshi,Entertainment,246944,217126
+2024-10,kalshi,Financials,1272498,1264920
+2024-10,kalshi,Health,12904,11142
+2024-10,kalshi,Politics,198141,291495
+2024-10,kalshi,Science and Technology,23645,48884
+2024-10,kalshi,Transportation,9946,4812
+2024-10,kalshi,World,377,3902
+2024-11,kalshi,?,199,1458
+2024-11,kalshi,Climate and Weather,6281021,9653091
+2024-11,kalshi,Commodities,716,1619
+2024-11,kalshi,Companies,47513,87476
+2024-11,kalshi,Crypto,14602712,22425592
+2024-11,kalshi,Economics,1322644,1293949
+2024-11,kalshi,Elections,216803135,299943582
+2024-11,kalshi,Entertainment,2904477,3024557
+2024-11,kalshi,Financials,2750583,2504083
+2024-11,kalshi,Health,48460,47274
+2024-11,kalshi,Politics,14219438,18688612
+2024-11,kalshi,Science and Technology,355468,241863
+2024-11,kalshi,World,1376,3007
+2024-12,kalshi,?,501,4342
+2024-12,kalshi,Climate and Weather,5459132,9750009
+2024-12,kalshi,Commodities,603,611
+2024-12,kalshi,Companies,178108,269840
+2024-12,kalshi,Crypto,14757068,19001305
+2024-12,kalshi,Economics,1540635,1362339
+2024-12,kalshi,Elections,11029893,14342781
+2024-12,kalshi,Entertainment,4100516,4896056
+2024-12,kalshi,Financials,1869786,1868101
+2024-12,kalshi,Health,71008,89196
+2024-12,kalshi,Politics,5897530,7679021
+2024-12,kalshi,Science and Technology,279515,564924
+2024-12,kalshi,Social,0,2
+2024-12,kalshi,Sports,18757,32496
+2024-12,kalshi,Transportation,17596,62826
+2024-12,kalshi,World,11165,15421
+2025-01,kalshi,Climate and Weather,4020935,6275740
+2025-01,kalshi,Commodities,784,0
+2025-01,kalshi,Companies,887694,412938
+2025-01,kalshi,Crypto,8016126,8712572
+2025-01,kalshi,Economics,1160314,1137227
+2025-01,kalshi,Elections,1936408,3279618
+2025-01,kalshi,Entertainment,4182179,4252094
+2025-01,kalshi,Financials,1051246,1354433
+2025-01,kalshi,Health,21329,17001
+2025-01,kalshi,Mentions,41704,41270
+2025-01,kalshi,Politics,15453479,16328180
+2025-01,kalshi,Science and Technology,191989,258827
+2025-01,kalshi,Sports,2252660,1313691
+2025-01,kalshi,Transportation,8,891
+2025-01,kalshi,World,29195,19592
+2025-02,kalshi,Climate and Weather,3200754,5121162
+2025-02,kalshi,Commodities,3,2
+2025-02,kalshi,Companies,17232,13974
+2025-02,kalshi,Crypto,9428613,10215262
+2025-02,kalshi,Economics,1390378,1245317
+2025-02,kalshi,Elections,608602,1132495
+2025-02,kalshi,Entertainment,7110125,7404258
+2025-02,kalshi,Financials,1579733,2147755
+2025-02,kalshi,Health,16606,21990
+2025-02,kalshi,Mentions,2157715,1598863
+2025-02,kalshi,Politics,7830128,6593070
+2025-02,kalshi,Science and Technology,493644,553664
+2025-02,kalshi,Sports,10683692,6891516
+2025-02,kalshi,World,252406,114694
+2025-03,kalshi,Climate and Weather,2702183,4770873
+2025-03,kalshi,Commodities,53,255
+2025-03,kalshi,Companies,10789,23111
+2025-03,kalshi,Crypto,7997497,8271093
+2025-03,kalshi,Economics,2269930,1624194
+2025-03,kalshi,Elections,1043693,1089690
+2025-03,kalshi,Entertainment,3782342,3796847
+2025-03,kalshi,Financials,1612155,2103593
+2025-03,kalshi,Health,3738,21508
+2025-03,kalshi,Mentions,4110804,2354159
+2025-03,kalshi,Politics,2512439,4036336
+2025-03,kalshi,Science and Technology,571803,1004156
+2025-03,kalshi,Sports,142512044,51231537
+2025-03,kalshi,World,661,13072
+2025-04,kalshi,Climate and Weather,1841188,2920659
+2025-04,kalshi,Commodities,220,4
+2025-04,kalshi,Companies,13871,17042
+2025-04,kalshi,Crypto,8378193,7935809
+2025-04,kalshi,Economics,12370447,9335786
+2025-04,kalshi,Elections,5744252,7375692
+2025-04,kalshi,Entertainment,2288263,1696784
+2025-04,kalshi,Financials,3884720,4677281
+2025-04,kalshi,Health,3964,7896
+2025-04,kalshi,Mentions,700456,614994
+2025-04,kalshi,Politics,1453099,2862299
+2025-04,kalshi,Science and Technology,253484,391422
+2025-04,kalshi,Social,487,4
+2025-04,kalshi,Sports,79243114,50518090
+2025-04,kalshi,Transportation,5380,16191
+2025-04,kalshi,World,27990,27939
+2025-05,kalshi,Climate and Weather,1897395,2853888
+2025-05,kalshi,Commodities,40,503
+2025-05,kalshi,Companies,55964,72996
+2025-05,kalshi,Crypto,7490467,8190643
+2025-05,kalshi,Economics,11974113,6679762
+2025-05,kalshi,Elections,2805560,4507667
+2025-05,kalshi,Entertainment,1645358,1769952
+2025-05,kalshi,Financials,5781158,6259574
+2025-05,kalshi,Health,2954,12395
+2025-05,kalshi,Mentions,900636,602210
+2025-05,kalshi,Politics,1169613,1426827
+2025-05,kalshi,Science and Technology,343557,420282
+2025-05,kalshi,Social,5,13
+2025-05,kalshi,Sports,142944585,79646264
+2025-05,kalshi,Transportation,4288,34351
+2025-05,kalshi,World,158863,122729
+2025-06,kalshi,Climate and Weather,1894764,2864985
+2025-06,kalshi,Commodities,3203,2684
+2025-06,kalshi,Companies,80890,51270
+2025-06,kalshi,Crypto,9323377,10039416
+2025-06,kalshi,Economics,8305982,7545818
+2025-06,kalshi,Education,19,330
+2025-06,kalshi,Elections,6087262,6866056
+2025-06,kalshi,Entertainment,1347784,1543833
+2025-06,kalshi,Financials,3696581,4428790
+2025-06,kalshi,Health,7562,12632
+2025-06,kalshi,Mentions,771178,539711
+2025-06,kalshi,Politics,1348517,1932512
+2025-06,kalshi,Science and Technology,287858,487612
+2025-06,kalshi,Social,284,2748
+2025-06,kalshi,Sports,177115819,101133055
+2025-06,kalshi,Transportation,454,1117
+2025-06,kalshi,World,93319,84629
+2025-07,kalshi,Climate and Weather,1878830,3060119
+2025-07,kalshi,Commodities,178,284
+2025-07,kalshi,Companies,47955,117466
+2025-07,kalshi,Crypto,15683127,16162902
+2025-07,kalshi,Economics,12191920,9139997
+2025-07,kalshi,Education,119,1539
+2025-07,kalshi,Elections,2297112,4898413
+2025-07,kalshi,Entertainment,2174725,1912993
+2025-07,kalshi,Financials,3422726,3669160
+2025-07,kalshi,Health,4405,13562
+2025-07,kalshi,Mentions,930272,533531
+2025-07,kalshi,Politics,3295340,3731373
+2025-07,kalshi,Science and Technology,310160,465507
+2025-07,kalshi,Social,82538,236833
+2025-07,kalshi,Sports,164898915,82998838
+2025-07,kalshi,Transportation,2121,811
+2025-07,kalshi,World,24299,43762
+2025-08,kalshi,Climate and Weather,2265652,3171516
+2025-08,kalshi,Commodities,173,433
+2025-08,kalshi,Companies,100231,131828
+2025-08,kalshi,Crypto,23994469,25789437
+2025-08,kalshi,Economics,8275220,9866293
+2025-08,kalshi,Education,8,108
+2025-08,kalshi,Elections,1515844,4993514
+2025-08,kalshi,Entertainment,2545468,2802026
+2025-08,kalshi,Financials,3210943,3960593
+2025-08,kalshi,Health,7253,17130
+2025-08,kalshi,Mentions,1040502,662367
+2025-08,kalshi,Politics,2536559,4230571
+2025-08,kalshi,Science and Technology,576458,646291
+2025-08,kalshi,Social,9723,35592
+2025-08,kalshi,Sports,206324582,89180422
+2025-08,kalshi,Transportation,4653,1837
+2025-08,kalshi,World,8958,33997
+2025-09,kalshi,Climate and Weather,2347901,3046658
+2025-09,kalshi,Commodities,24,7119
+2025-09,kalshi,Companies,101414,118366
+2025-09,kalshi,Crypto,24506226,27746571
+2025-09,kalshi,Economics,14798971,15587852
+2025-09,kalshi,Elections,3853207,4537968
+2025-09,kalshi,Entertainment,4303690,3585729
+2025-09,kalshi,Exotics,80560,287
+2025-09,kalshi,Financials,5835042,5678501
+2025-09,kalshi,Health,8987,16347
+2025-09,kalshi,Mentions,2794998,2006256
+2025-09,kalshi,Politics,3665007,4918492
+2025-09,kalshi,Science and Technology,568985,549746
+2025-09,kalshi,Social,14303,25131
+2025-09,kalshi,Sports,887338619,372640231
+2025-09,kalshi,Transportation,24,0
+2025-09,kalshi,World,11053,35886
+2025-10,kalshi,Climate and Weather,3529645,4699998
+2025-10,kalshi,Commodities,214,278
+2025-10,kalshi,Companies,60547,86745
+2025-10,kalshi,Crypto,30914575,34816029
+2025-10,kalshi,Culture,95,0
+2025-10,kalshi,Economics,8183273,9802441
+2025-10,kalshi,Education,0,663
+2025-10,kalshi,Elections,18175072,15570147
+2025-10,kalshi,Entertainment,5587039,4946204
+2025-10,kalshi,Exotics,6936862,425727
+2025-10,kalshi,Financials,7993643,7903100
+2025-10,kalshi,Health,11341,14917
+2025-10,kalshi,Mentions,6528231,5243361
+2025-10,kalshi,Politics,11049008,12833189
+2025-10,kalshi,Science and Technology,743482,1029426
+2025-10,kalshi,Social,19529,70200
+2025-10,kalshi,Sports,1326485234,518570433
+2025-10,kalshi,Transportation,89,26
+2025-10,kalshi,World,11585,26684
+2025-11,kalshi,Climate and Weather,2649071,4583432
+2025-11,kalshi,Commodities,40648,35672
+2025-11,kalshi,Companies,716167,184770
+2025-11,kalshi,Crypto,29207789,35557131
+2025-11,kalshi,Economics,5756647,5797000
+2025-11,kalshi,Education,2,0
+2025-11,kalshi,Elections,30218817,30053780
+2025-11,kalshi,Entertainment,7817787,10030413
+2025-11,kalshi,Exotics,19304258,3485159
+2025-11,kalshi,Financials,5973984,6539456
+2025-11,kalshi,Health,25979,78849
+2025-11,kalshi,Mentions,5818868,4957503
+2025-11,kalshi,Politics,15185123,22817121
+2025-11,kalshi,Science and Technology,1738005,2487534
+2025-11,kalshi,Social,19448,9041
+2025-11,kalshi,Sports,1754398687,690976540
+2025-11,kalshi,Transportation,165,341
+2025-11,kalshi,World,49603,106291
+2025-12,kalshi,Climate and Weather,5423972,8708210
+2025-12,kalshi,Commodities,306459,277966
+2025-12,kalshi,Companies,427824,241736
+2025-12,kalshi,Crypto,39328779,52556182
+2025-12,kalshi,Economics,8285243,7228274
+2025-12,kalshi,Education,3,2
+2025-12,kalshi,Elections,4208748,6447038
+2025-12,kalshi,Entertainment,11976649,13588104
+2025-12,kalshi,Exotics,48704979,7984020
+2025-12,kalshi,Financials,5443733,8281707
+2025-12,kalshi,Health,23996,159349
+2025-12,kalshi,Mentions,11176031,8923112
+2025-12,kalshi,Politics,6352938,14891188
+2025-12,kalshi,Science and Technology,2543002,5741613
+2025-12,kalshi,Social,45903,183952
+2025-12,kalshi,Sports,1682678830,799442918
+2025-12,kalshi,Transportation,332,709
+2025-12,kalshi,World,18650,39284
+2026-01,kalshi,Climate and Weather,9624814,16315625
+2026-01,kalshi,Commodities,213338,313119
+2026-01,kalshi,Companies,477073,294104
+2026-01,kalshi,Crypto,82431015,84237660
+2026-01,kalshi,Economics,8796964,8495713
+2026-01,kalshi,Elections,8122673,10457640
+2026-01,kalshi,Entertainment,10710396,9969295
+2026-01,kalshi,Exotics,102051571,19720395
+2026-01,kalshi,Financials,6036560,7619497
+2026-01,kalshi,Health,943,224
+2026-01,kalshi,Mentions,21559551,17496998
+2026-01,kalshi,Politics,37365139,39856115
+2026-01,kalshi,Science and Technology,1495384,1867428
+2026-01,kalshi,Social,660,3122
+2026-01,kalshi,Sports,2249185153,1089670409
+2026-01,kalshi,World,475,567
+2026-02,kalshi,Climate and Weather,11734165,17810277
+2026-02,kalshi,Commodities,134510,159883
+2026-02,kalshi,Companies,10522726,18708173
+2026-02,kalshi,Crypto,197685909,186638252
+2026-02,kalshi,Economics,7051147,8581499
+2026-02,kalshi,Elections,13050318,17792368
+2026-02,kalshi,Entertainment,40807159,40656468
+2026-02,kalshi,Exotics,139615385,11069875
+2026-02,kalshi,Financials,6519000,6849894
+2026-02,kalshi,Mentions,33044244,20756489
+2026-02,kalshi,Politics,24011922,36465952
+2026-02,kalshi,Science and Technology,3997860,5680073
+2026-02,kalshi,Social,1826,3627
+2026-02,kalshi,Sports,2374997526,1009994878
+2026-02,kalshi,World,242,660
+2026-03,kalshi,Climate and Weather,11274373,20433809
+2026-03,kalshi,Commodities,4548390,4921746
+2026-03,kalshi,Companies,27850,57399
+2026-03,kalshi,Crypto,293450030,301171735
+2026-03,kalshi,Economics,19057276,15168036
+2026-03,kalshi,Elections,14945625,32222147
+2026-03,kalshi,Entertainment,18581889,12261224
+2026-03,kalshi,Exotics,245767603,27036310
+2026-03,kalshi,Financials,6015324,6142070
+2026-03,kalshi,Mentions,23867547,14565602
+2026-03,kalshi,Politics,10680151,17875419
+2026-03,kalshi,Science and Technology,1810241,2614819
+2026-03,kalshi,Social,37088,5773
+2026-03,kalshi,Sports,2899105494,1247369406
+2026-03,kalshi,World,20167,12558
+2026-04,kalshi,Climate and Weather,10394466,18339350
+2026-04,kalshi,Commodities,9838363,8276355
+2026-04,kalshi,Companies,58458,72456
+2026-04,kalshi,Crypto,343427170,318362029
+2026-04,kalshi,Economics,17704905,10565967
+2026-04,kalshi,Elections,10789780,25987017
+2026-04,kalshi,Entertainment,5609560,5847437
+2026-04,kalshi,Exotics,299791186,59034963
+2026-04,kalshi,Financials,5581101,6607504
+2026-04,kalshi,Mentions,22846558,13552567
+2026-04,kalshi,Politics,16168671,19127601
+2026-04,kalshi,Science and Technology,2335240,2605932
+2026-04,kalshi,Social,19,2657
+2026-04,kalshi,Sports,2918345740,1326407354
+2026-04,kalshi,World,24622,7757
+2026-05,kalshi,Climate and Weather,10303737,18326183
+2026-05,kalshi,Commodities,9492666,8034189
+2026-05,kalshi,Companies,164793,299865
+2026-05,kalshi,Crypto,497207748,459953230
+2026-05,kalshi,Economics,7071249,6460730
+2026-05,kalshi,Elections,27653347,35636265
+2026-05,kalshi,Entertainment,11753432,12999758
+2026-05,kalshi,Exotics,371478478,176989805
+2026-05,kalshi,Financials,7045825,8203195
+2026-05,kalshi,Mentions,11309238,8982045
+2026-05,kalshi,Politics,6724828,14949938
+2026-05,kalshi,Science and Technology,2575064,4552322
+2026-05,kalshi,Social,45,188
+2026-05,kalshi,Sports,3198234800,1520354972
+2026-05,kalshi,World,157,520
+2026-06,kalshi,Climate and Weather,10286598,16290561
+2026-06,kalshi,Commodities,8412286,8997507
+2026-06,kalshi,Companies,136503,145066
+2026-06,kalshi,Crypto,917543447,908204239
+2026-06,kalshi,Economics,10641305,5910768
+2026-06,kalshi,Elections,30084712,52075054
+2026-06,kalshi,Entertainment,10087122,16965249
+2026-06,kalshi,Exotics,753807058,481668692
+2026-06,kalshi,Financials,11446357,12616638
+2026-06,kalshi,Mentions,19699149,15338286
+2026-06,kalshi,Politics,7889996,14920253
+2026-06,kalshi,Science and Technology,2197022,4889443
+2026-06,kalshi,Social,96,210
+2026-06,kalshi,Sports,4503124522,2394390609
+2026-06,kalshi,World,1014,1100
+2026-07,kalshi,Climate and Weather,17737520,22780562
+2026-07,kalshi,Commodities,15841516,13675460
+2026-07,kalshi,Companies,108274,53931
+2026-07,kalshi,Crypto,1472106322,1448726168
+2026-07,kalshi,Economics,19633935,15966108
+2026-07,kalshi,Elections,16577738,26541839
+2026-07,kalshi,Entertainment,13885023,18062363
+2026-07,kalshi,Exotics,920472347,649656221
+2026-07,kalshi,Financials,17662219,18648142
+2026-07,kalshi,Mentions,27090414,19777969
+2026-07,kalshi,Politics,6571632,14516239
+2026-07,kalshi,Science and Technology,2464960,3741113
+2026-07,kalshi,Social,18,144
+2026-07,kalshi,Sports,5463520430,2794260115
+2026-07,kalshi,World,390,553
+2026-08,kalshi,Climate and Weather,18526781,22320461
+2026-08,kalshi,Commodities,107136931,97911601
+2026-08,kalshi,Companies,85713,99846
+2026-08,kalshi,Crypto,1814883558,1785982401
+2026-08,kalshi,Economics,12683956,11641286
+2026-08,kalshi,Elections,39776710,53116350
+2026-08,kalshi,Entertainment,7632677,11678923
+2026-08,kalshi,Exotics,867638477,673056047
+2026-08,kalshi,Financials,16551865,16118860
+2026-08,kalshi,Mentions,10089444,6699670
+2026-08,kalshi,Politics,4374315,11128376
+2026-08,kalshi,Science and Technology,1972387,3404202
+2026-08,kalshi,Social,11,55
+2026-08,kalshi,Sports,4253784035,2201688596
+2026-08,kalshi,World,244,784
+2026-09,kalshi,Climate and Weather,8092061,10894018
+2026-09,kalshi,Commodities,104934015,102758186
+2026-09,kalshi,Companies,128581,98156
+2026-09,kalshi,Crypto,1051436020,1035687716
+2026-09,kalshi,Economics,23427508,20272584
+2026-09,kalshi,Elections,10603742,13801235
+2026-09,kalshi,Entertainment,4447676,5038239
+2026-09,kalshi,Exotics,623377218,574177905
+2026-09,kalshi,Financials,6089605,6369997
+2026-09,kalshi,Mentions,3522015,2330442
+2026-09,kalshi,Politics,2240324,5645424
+2026-09,kalshi,Science and Technology,1471097,2435506
+2026-09,kalshi,Social,16,18
+2026-09,kalshi,Sports,2428934377,1223974460
+2026-09,kalshi,World,32,136
+2023-11,polymarket,culture/media,31666,10689
+2023-11,polymarket,finance/economics,247195,67533
+2023-11,polymarket,other,30670,305
+2023-11,polymarket,politics,1570,6314
+2023-11,polymarket,sport,48871,5540
+2023-11,polymarket,tech/science,135679,12813
+2023-12,polymarket,culture/media,9341,2273
+2023-12,polymarket,finance/economics,13220,1863
+2023-12,polymarket,other,48885,4841
+2023-12,polymarket,politics,4620,76
+2023-12,polymarket,sport,101645,9725
+2023-12,polymarket,tech/science,87252,26233
+2024-01,polymarket,culture/media,6516,353
+2024-01,polymarket,finance/economics,78984,46057
+2024-01,polymarket,other,29169,3682
+2024-01,polymarket,politics,1479832,405056
+2024-01,polymarket,sport,702477,115338
+2024-01,polymarket,tech/science,135013,30995
+2024-02,polymarket,crypto,471,74
+2024-02,polymarket,culture/media,174515,101016
+2024-02,polymarket,finance/economics,108810,29985
+2024-02,polymarket,politics,1012462,761213
+2024-02,polymarket,sport,790724,151904
+2024-02,polymarket,tech/science,2865,186
+2024-03,polymarket,crypto,0,2
+2024-03,polymarket,culture/media,39794,4071
+2024-03,polymarket,finance/economics,494371,41197
+2024-03,polymarket,other,55588,3161
+2024-03,polymarket,politics,489057,793982
+2024-03,polymarket,sport,419824,53798
+2024-03,polymarket,tech/science,7097,235
+2024-04,polymarket,crypto,137459,46252
+2024-04,polymarket,culture/media,160408,28834
+2024-04,polymarket,finance/economics,915,8070
+2024-04,polymarket,other,93350,7970
+2024-04,polymarket,politics,840511,1248795
+2024-04,polymarket,sport,1557484,229419
+2024-05,polymarket,crypto,114842,48875
+2024-05,polymarket,culture/media,225604,15866
+2024-05,polymarket,finance/economics,38204,9107
+2024-05,polymarket,other,10297,382
+2024-05,polymarket,politics,2313511,1131689
+2024-05,polymarket,sport,1632617,237009
+2024-05,polymarket,tech/science,4281,1299
+2024-06,polymarket,crypto,176239,57820
+2024-06,polymarket,culture/media,150478,12218
+2024-06,polymarket,finance/economics,24549,1661
+2024-06,polymarket,other,49866,9935
+2024-06,polymarket,politics,3216907,1590911
+2024-06,polymarket,sport,1299365,229926
+2024-06,polymarket,tech/science,6284,3
+2024-07,polymarket,crypto,1082529,373448
+2024-07,polymarket,culture/media,410866,78791
+2024-07,polymarket,finance/economics,44853,15376
+2024-07,polymarket,other,344104,47520
+2024-07,polymarket,politics,11576766,9468105
+2024-07,polymarket,sport,2800925,776755
+2024-07,polymarket,tech/science,747,70
+2024-08,polymarket,crypto,10842,5348
+2024-08,polymarket,culture/media,875036,189766
+2024-08,polymarket,finance/economics,13619,6809
+2024-08,polymarket,other,3681,380
+2024-08,polymarket,politics,27614516,13597948
+2024-08,polymarket,sport,9757232,5891025
+2024-08,polymarket,tech/science,20486,6294
+2024-09,polymarket,crypto,26829,14974
+2024-09,polymarket,culture/media,1416172,358525
+2024-09,polymarket,finance/economics,65190,23358
+2024-09,polymarket,other,1743,454
+2024-09,polymarket,politics,33472722,20866651
+2024-09,polymarket,sport,17879798,6363799
+2024-09,polymarket,tech/science,136975,37401
+2024-10,polymarket,crypto,88873,57434
+2024-10,polymarket,culture/media,1724634,408171
+2024-10,polymarket,finance/economics,84540,39053
+2024-10,polymarket,other,54437,26780
+2024-10,polymarket,politics,297696722,213426110
+2024-10,polymarket,sport,39891452,18621880
+2024-10,polymarket,tech/science,81672,41471
+2024-11,polymarket,crypto,8301844,4521325
+2024-11,polymarket,culture/media,2438639,632044
+2024-11,polymarket,finance/economics,356609,95245
+2024-11,polymarket,other,3763089,255035
+2024-11,polymarket,politics,162531538,116186782
+2024-11,polymarket,sport,219951016,127975794
+2024-11,polymarket,tech/science,171371,58393
+2024-12,polymarket,crypto,832498,551490
+2024-12,polymarket,culture/media,2860044,869434
+2024-12,polymarket,finance/economics,2350884,423914
+2024-12,polymarket,other,88239,10371
+2024-12,polymarket,politics,1116360,402392
+2024-12,polymarket,sport,305126326,131335145
+2024-12,polymarket,tech/science,4009294,157272
+2025-01,polymarket,crypto,995,424
+2025-01,polymarket,culture/media,1407917,323951
+2025-01,polymarket,finance/economics,151693,29184
+2025-01,polymarket,other,151889,7959
+2025-01,polymarket,politics,196874,60829
+2025-01,polymarket,sport,170603544,76189343
+2025-01,polymarket,tech/science,318893,35460
+2025-01,polymarket,weather/climate,92125,26600
+2025-02,polymarket,crypto,2135,1343
+2025-02,polymarket,culture/media,4700985,1121236
+2025-02,polymarket,finance/economics,352866,113898
+2025-02,polymarket,politics,591132,243182
+2025-02,polymarket,sport,137024696,69635213
+2025-02,polymarket,tech/science,61708,40286
+2025-03,polymarket,crypto,4172,539
+2025-03,polymarket,culture/media,3850561,644342
+2025-03,polymarket,finance/economics,332154,82046
+2025-03,polymarket,other,77662,27229
+2025-03,polymarket,politics,979324,191855
+2025-03,polymarket,sport,129204577,55319716
+2025-03,polymarket,tech/science,69852,37101
+2025-04,polymarket,crypto,4668,614
+2025-04,polymarket,culture/media,1474558,317974
+2025-04,polymarket,finance/economics,159262,79754
+2025-04,polymarket,other,245555,217729
+2025-04,polymarket,politics,2301353,961154
+2025-04,polymarket,sport,101864825,30580236
+2025-04,polymarket,tech/science,200350,76103
+2025-05,polymarket,crypto,3440839,653794
+2025-05,polymarket,culture/media,1790790,590664
+2025-05,polymarket,finance/economics,59813,26125
+2025-05,polymarket,other,92604,14874
+2025-05,polymarket,politics,781980,343682
+2025-05,polymarket,sport,103434593,28608096
+2025-05,polymarket,tech/science,237400,35447
+2025-05,polymarket,weather/climate,867,92
+2025-06,polymarket,crypto,9334990,1934063
+2025-06,polymarket,culture/media,1323887,382987
+2025-06,polymarket,finance/economics,188782,27019
+2025-06,polymarket,other,202370,8017
+2025-06,polymarket,politics,677574,184358
+2025-06,polymarket,sport,118530944,28707465
+2025-06,polymarket,tech/science,78089,17862
+2025-06,polymarket,weather/climate,6128,3174
+2025-07,polymarket,crypto,12501174,2695506
+2025-07,polymarket,culture/media,1942949,464556
+2025-07,polymarket,finance/economics,332827,99881
+2025-07,polymarket,other,194004,43288
+2025-07,polymarket,politics,521696,247025
+2025-07,polymarket,sport,107685832,21134750
+2025-07,polymarket,tech/science,355151,73053
+2025-07,polymarket,weather/climate,2706,964
+2025-08,polymarket,crypto,13342065,1903048
+2025-08,polymarket,culture/media,1242604,199399
+2025-08,polymarket,finance/economics,170457,37900
+2025-08,polymarket,other,263114,48347
+2025-08,polymarket,politics,1141271,284412
+2025-08,polymarket,sport,140028990,24835364
+2025-08,polymarket,tech/science,645918,216219
+2025-08,polymarket,weather/climate,11563,5743
+2025-09,polymarket,crypto,5295785,319796
+2025-09,polymarket,culture/media,1758481,280513
+2025-09,polymarket,finance/economics,1051506,126783
+2025-09,polymarket,other,1233711,332405
+2025-09,polymarket,politics,1674508,508213
+2025-09,polymarket,sport,225484758,40186991
+2025-09,polymarket,tech/science,277998,26437
+2025-09,polymarket,weather/climate,12204,3941
+2025-10,polymarket,crypto,4533769,1288676
+2025-10,polymarket,culture/media,1648666,235291
+2025-10,polymarket,finance/economics,956230,330703
+2025-10,polymarket,other,3138152,1195043
+2025-10,polymarket,politics,4496141,1334518
+2025-10,polymarket,sport,374913213,83649966
+2025-10,polymarket,tech/science,822562,123167
+2025-10,polymarket,weather/climate,12314,7463
+2025-11,polymarket,crypto,13255929,6172459
+2025-11,polymarket,culture/media,2558034,439555
+2025-11,polymarket,finance/economics,922001,159623
+2025-11,polymarket,other,1159205,308784
+2025-11,polymarket,politics,3616486,1399139
+2025-11,polymarket,sport,570014729,130520353
+2025-11,polymarket,tech/science,5880448,1168735
+2025-11,polymarket,weather/climate,5051,13387
+2025-12,polymarket,crypto,22145957,10975752
+2025-12,polymarket,culture/media,6444597,1464452
+2025-12,polymarket,finance/economics,3070502,530259
+2025-12,polymarket,other,4427453,950653
+2025-12,polymarket,politics,4355020,942650
+2025-12,polymarket,sport,577733121,137941654
+2025-12,polymarket,tech/science,5825548,1352688
+2025-12,polymarket,weather/climate,12238,778
+2026-01,polymarket,crypto,480913,417409
+2026-01,polymarket,culture/media,32986,12383
+2026-01,polymarket,finance/economics,203452,171455
+2026-01,polymarket,other,4247035,1307797
+2026-01,polymarket,politics,4081669,1205752
+2026-01,polymarket,sport,152523035,26218696
+2026-01,polymarket,tech/science,33445,5917
+2026-02,polymarket,crypto,10561016,3431383
+2026-02,polymarket,culture/media,349757,73831
+2026-02,polymarket,finance/economics,63136,213133
+2026-02,polymarket,other,6477526,3296515
+2026-02,polymarket,politics,1712593,696373
+2026-02,polymarket,sport,184571251,34727668
+2026-02,polymarket,tech/science,577039,243408
+2026-02,polymarket,weather/climate,384370,64289
+2026-03,polymarket,crypto,28006,6320
+2026-03,polymarket,culture/media,77519,25328
+2026-03,polymarket,finance/economics,214102,70776
+2026-03,polymarket,other,30415146,15624362
+2026-03,polymarket,politics,3258188,1948087
+2026-03,polymarket,sport,93254356,31024591
+2026-03,polymarket,tech/science,20006,12313
+2026-04,polymarket,crypto,67134,4049
+2026-04,polymarket,culture/media,8817,10110
+2026-04,polymarket,finance/economics,503,95
+2026-04,polymarket,geopolitics,16120,443
+2026-04,polymarket,other,5903292,3633583
+2026-04,polymarket,politics,148424,41692
+2026-04,polymarket,sport,211395071,60727994
+2026-04,polymarket,tech/science,0,2
+2026-05,polymarket,crypto,57382,16453
+2026-05,polymarket,culture/media,5834,6711
+2026-05,polymarket,finance/economics,1851,94
+2026-05,polymarket,geopolitics,124462,99866
+2026-05,polymarket,other,12972666,6558216
+2026-05,polymarket,politics,772215,100320
+2026-05,polymarket,sport,166357445,36230654
+2026-06,polymarket,crypto,1673,1464
+2026-06,polymarket,culture/media,23899,6797
+2026-06,polymarket,finance/economics,8877,265
+2026-06,polymarket,geopolitics,75475,52310
+2026-06,polymarket,other,6620087,2506844
+2026-06,polymarket,politics,3128053,1025817
+2026-06,polymarket,sport,263626520,59963759
+2026-06,polymarket,tech/science,190448,21275
+2026-07,polymarket,culture/media,84779,33535
+2026-07,polymarket,finance/economics,12240,2639
+2026-07,polymarket,geopolitics,190000,170265
+2026-07,polymarket,other,3727067,822908
+2026-07,polymarket,politics,771827,230126
+2026-07,polymarket,sport,120767935,36075245
+2026-07,polymarket,tech/science,1492,1181
+2026-08,polymarket,culture/media,352404,139821
+2026-08,polymarket,finance/economics,38506,12301
+2026-08,polymarket,geopolitics,99008,45304
+2026-08,polymarket,other,3941790,1232460
+2026-08,polymarket,politics,314189,42235
+2026-08,polymarket,sport,134326181,49300573
+2026-08,polymarket,tech/science,222368,69360
+2026-09,polymarket,culture/media,173304,77288
+2026-09,polymarket,finance/economics,66714,16319
+2026-09,polymarket,geopolitics,74016,35417
+2026-09,polymarket,other,1167555,559049
+2026-09,polymarket,politics,22259,9982
+2026-09,polymarket,sport,75631340,27951340
+2026-09,polymarket,tech/science,284663,56355

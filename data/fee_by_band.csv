@@ -1,0 +1,8 @@
+band,price_basis,take_pct,fee_usd_x512,stake_usd_x512,fills_x512,note
+0-5c,price_paid,6.83,48626634.17,711798058.77,106317312,1/512 sample x512; take_pct = exact 0.07*P_yes*(1-P_yes)*C / stake on this mix; banded by price paid for taker side
+5-20c,price_paid,6.1,199186840.71,3265144669.89,190073344,1/512 sample x512; take_pct = exact 0.07*P_yes*(1-P_yes)*C / stake on this mix; banded by price paid for taker side
+20-40c,price_paid,4.85,383893344.91,7921846581.32,225805824,1/512 sample x512; take_pct = exact 0.07*P_yes*(1-P_yes)*C / stake on this mix; banded by price paid for taker side
+40-60c,price_paid,3.48,575792355.13,16537878863.81,270434816,1/512 sample x512; take_pct = exact 0.07*P_yes*(1-P_yes)*C / stake on this mix; banded by price paid for taker side
+60-80c,price_paid,2.14,320363010.11,14953158056.41,194849792,1/512 sample x512; take_pct = exact 0.07*P_yes*(1-P_yes)*C / stake on this mix; banded by price paid for taker side
+80-95c,price_paid,0.86,124823231.19,14590642898.09,138201600,1/512 sample x512; take_pct = exact 0.07*P_yes*(1-P_yes)*C / stake on this mix; banded by price paid for taker side
+95-100c,price_paid,0.16,18681208.86,11748061169.22,82673152,1/512 sample x512; take_pct = exact 0.07*P_yes*(1-P_yes)*C / stake on this mix; banded by price paid for taker side

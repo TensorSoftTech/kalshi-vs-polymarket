@@ -1,0 +1,25 @@
+# Large compressed tapes / samples — keep local; regenerate from raw/
+*.gz
+data/*.gz
+data/kalshi_market_days_*.csv.gz
+data/kalshi_fills_sample.csv.gz
+data/kalshi_ticker_ids.csv.gz
+data/polymarket_event_days.csv.gz
+
+# Local drafts / critic passes (finished piece publishes on the research page)
+review/
+study/
+study.md
+
+# Secrets / local junk
+.DS_Store
+.env*
+*.pem
+*.key
+credentials.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.ipynb_checkpoints/

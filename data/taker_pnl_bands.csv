@@ -1,0 +1,125 @@
+category,band,pnl_usd,stake_usd,taker_edge_pct,label_source
+?,a <5c,8196823.04,796968.96,1028.5,official_settlement_x512
+?,b 5-20c,-468203.52,1042667.52,-44.9,official_settlement_x512
+?,c 20-40c,-107878.4,1916774.4,-5.63,official_settlement_x512
+?,d 40-60c,-1473085.44,4679229.44,-31.48,official_settlement_x512
+?,e 60-80c,-787517.44,4916285.44,-16.02,official_settlement_x512
+?,f 80-95c,9231.36,5771760.64,0.16,official_settlement_x512
+?,g 95c+,149309.44,9542850.56,1.56,official_settlement_x512
+Climate and Weather,a <5c,-1473369.8,2395553.48,-61.5,official_settlement_x512
+Climate and Weather,b 5-20c,-764019.61,6813688.73,-11.21,official_settlement_x512
+Climate and Weather,c 20-40c,-423174.14,14574782.46,-2.9,official_settlement_x512
+Climate and Weather,d 40-60c,-105732.86,21646473.98,-0.49,official_settlement_x512
+Climate and Weather,e 60-80c,222624.82,33822738.38,0.66,official_settlement_x512
+Climate and Weather,f 80-95c,248688.03,47661409.89,0.52,official_settlement_x512
+Climate and Weather,g 95c+,-8242.02,81078588.26,-0.01,official_settlement_x512
+Commodities,a <5c,-63626.85,671498.85,-9.48,official_settlement_x512
+Commodities,b 5-20c,-359340.72,5453105.84,-6.59,official_settlement_x512
+Commodities,c 20-40c,-1956820.58,15498135.14,-12.63,official_settlement_x512
+Commodities,d 40-60c,-416039.99,29593711.67,-1.41,official_settlement_x512
+Commodities,e 60-80c,740383.64,42873506.92,1.73,official_settlement_x512
+Commodities,f 80-95c,787079.92,41011745.04,1.92,official_settlement_x512
+Commodities,g 95c+,152787.95,54419648.53,0.28,official_settlement_x512
+Companies,a <5c,-248001.02,248001.02,-100.0,official_settlement_x512
+Companies,b 5-20c,-3138483.2,3143603.2,-99.84,official_settlement_x512
+Companies,c 20-40c,-1095615.23,1360831.23,-80.51,official_settlement_x512
+Companies,d 40-60c,-193360.95,2931301.43,-6.6,official_settlement_x512
+Companies,e 60-80c,174019.17,1849409.95,9.41,official_settlement_x512
+Companies,f 80-95c,1991585.43,14135385.45,14.09,official_settlement_x512
+Companies,g 95c+,118568.96,3603159.04,3.29,official_settlement_x512
+Crypto,a <5c,-3655337.98,17305841.66,-21.12,official_settlement_x512
+Crypto,b 5-20c,-12854281.63,173119553.95,-7.43,official_settlement_x512
+Crypto,c 20-40c,-11093909.2,430906573.52,-2.57,official_settlement_x512
+Crypto,d 40-60c,-2640531.87,775751126.43,-0.34,official_settlement_x512
+Crypto,e 60-80c,2639731.87,975358450.53,0.27,official_settlement_x512
+Crypto,f 80-95c,2763502.65,1016742709.19,0.27,official_settlement_x512
+Crypto,g 95c+,-13645657.33,1052498649.33,-1.3,official_settlement_x512
+Economics,a <5c,-4540632.37,4593368.37,-98.85,official_settlement_x512
+Economics,b 5-20c,-21775554.34,23374284.58,-93.16,official_settlement_x512
+Economics,c 20-40c,-3120027.7,22539860.02,-13.84,official_settlement_x512
+Economics,d 40-60c,4214967.15,32627764.37,12.92,official_settlement_x512
+Economics,e 60-80c,7933827.38,38746129.1,20.48,official_settlement_x512
+Economics,f 80-95c,13299483.76,114330678.16,11.63,official_settlement_x512
+Economics,g 95c+,1811429.11,71972512.01,2.52,official_settlement_x512
+Elections,a <5c,-8396027.14,10824555.78,-77.56,official_settlement_x512
+Elections,b 5-20c,-22386630.51,33937504.11,-65.96,official_settlement_x512
+Elections,c 20-40c,-13942271.44,47106262.48,-29.6,official_settlement_x512
+Elections,d 40-60c,-2331875.23,133839208.35,-1.74,official_settlement_x512
+Elections,e 60-80c,13131023.0,68387353.96,19.2,official_settlement_x512
+Elections,f 80-95c,4544123.9,130952902.66,3.47,official_settlement_x512
+Elections,g 95c+,5499418.82,306786604.86,1.79,official_settlement_x512
+Entertainment,a <5c,-4358811.76,5051373.68,-86.29,official_settlement_x512
+Entertainment,b 5-20c,-5445242.83,13337917.39,-40.83,official_settlement_x512
+Entertainment,c 20-40c,-6831219.05,19763422.57,-34.56,official_settlement_x512
+Entertainment,d 40-60c,-2848747.11,26199981.67,-10.87,official_settlement_x512
+Entertainment,e 60-80c,4243055.16,40164563.4,10.56,official_settlement_x512
+Entertainment,f 80-95c,3346166.02,49762324.22,6.72,official_settlement_x512
+Entertainment,g 95c+,203070.48,78897130.48,0.26,official_settlement_x512
+Exotics,a <5c,-75356803.61,217046209.05,-34.72,official_settlement_x512
+Exotics,b 5-20c,-35264016.69,496419488.05,-7.1,official_settlement_x512
+Exotics,c 20-40c,-66044003.52,550451555.52,-12.0,official_settlement_x512
+Exotics,d 40-60c,13754589.14,445429671.98,3.09,official_settlement_x512
+Exotics,e 60-80c,-9666573.46,302279580.82,-3.2,official_settlement_x512
+Exotics,f 80-95c,5265596.3,460716335.22,1.14,official_settlement_x512
+Exotics,g 95c+,-10776681.56,401076058.2,-2.69,official_settlement_x512
+Financials,a <5c,4374508.13,1084435.87,403.39,official_settlement_x512
+Financials,b 5-20c,8052875.56,7216945.88,111.58,official_settlement_x512
+Financials,c 20-40c,-5942113.48,18193730.76,-32.66,official_settlement_x512
+Financials,d 40-60c,7583584.36,35785611.16,21.19,official_settlement_x512
+Financials,e 60-80c,-7531769.14,55940130.1,-13.46,official_settlement_x512
+Financials,f 80-95c,716483.53,52329394.23,1.37,official_settlement_x512
+Financials,g 95c+,610756.66,45530790.86,1.34,official_settlement_x512
+Health,a <5c,-5852.16,30940.16,-18.91,official_settlement_x512
+Health,b 5-20c,-79662.08,79662.08,-100.0,official_settlement_x512
+Health,c 20-40c,-163568.64,175344.64,-93.28,official_settlement_x512
+Health,d 40-60c,-139417.6,224921.6,-61.98,official_settlement_x512
+Health,e 60-80c,20546.56,381885.44,5.38,official_settlement_x512
+Health,f 80-95c,120381.44,772546.56,15.58,official_settlement_x512
+Health,g 95c+,3942.4,202905.6,1.94,official_settlement_x512
+Mentions,a <5c,-2833539.53,3378727.37,-83.86,official_settlement_x512
+Mentions,b 5-20c,-3285632.31,7031557.43,-46.73,official_settlement_x512
+Mentions,c 20-40c,-217212.21,16329519.41,-1.33,official_settlement_x512
+Mentions,d 40-60c,-3821756.47,26468704.31,-14.44,official_settlement_x512
+Mentions,e 60-80c,395374.49,33034789.99,1.2,official_settlement_x512
+Mentions,f 80-95c,478276.97,28271552.15,1.69,official_settlement_x512
+Mentions,g 95c+,635246.49,46449445.99,1.37,official_settlement_x512
+Politics,a <5c,-2431984.5,2495047.54,-97.47,official_settlement_x512
+Politics,b 5-20c,-2861457.76,16050705.76,-17.83,official_settlement_x512
+Politics,c 20-40c,2026449.56,21547976.04,9.4,official_settlement_x512
+Politics,d 40-60c,1760210.53,24376222.11,7.22,official_settlement_x512
+Politics,e 60-80c,-73092.81,33446742.73,-0.22,official_settlement_x512
+Politics,f 80-95c,-1416327.31,48378477.71,-2.93,official_settlement_x512
+Politics,g 95c+,1555497.96,105027552.28,1.48,official_settlement_x512
+Science and Technology,a <5c,-884843.32,904811.32,-97.79,official_settlement_x512
+Science and Technology,b 5-20c,-1528319.33,2085370.21,-73.29,official_settlement_x512
+Science and Technology,c 20-40c,-908524.68,1525638.28,-59.55,official_settlement_x512
+Science and Technology,d 40-60c,219821.06,1849780.22,11.88,official_settlement_x512
+Science and Technology,e 60-80c,941483.78,4877790.46,19.3,official_settlement_x512
+Science and Technology,f 80-95c,750014.37,7155531.87,10.48,official_settlement_x512
+Science and Technology,g 95c+,527710.62,21397204.58,2.47,official_settlement_x512
+Social,b 5-20c,-4853.76,4853.76,-100.0,official_settlement_x512
+Social,c 20-40c,-3819.52,29419.52,-12.98,official_settlement_x512
+Social,d 40-60c,-18647.04,39127.04,-47.66,official_settlement_x512
+Social,e 60-80c,5816.32,20295.68,28.66,official_settlement_x512
+Social,f 80-95c,82708.48,506091.52,16.34,official_settlement_x512
+Sports,a <5c,-5863630.67,125172021.07,-4.68,official_settlement_x512
+Sports,b 5-20c,-121054964.66,1254518777.78,-9.65,official_settlement_x512
+Sports,c 20-40c,-134359871.53,3730660057.13,-3.6,official_settlement_x512
+Sports,d 40-60c,-214186397.04,9597170502.0,-2.23,official_settlement_x512
+Sports,e 60-80c,-38668612.82,8136273118.42,-0.48,official_settlement_x512
+Sports,f 80-95c,-81088204.11,7435472792.91,-1.09,official_settlement_x512
+Sports,g 95c+,4548180.96,4627336199.2,0.1,official_settlement_x512
+Transportation,a <5c,-675.84,675.84,-100.0,official_settlement_x512
+Transportation,b 5-20c,-9948.16,29404.16,-33.83,official_settlement_x512
+Transportation,c 20-40c,-3256.32,25272.32,-12.88,official_settlement_x512
+Transportation,d 40-60c,22574.08,198097.92,11.4,official_settlement_x512
+Transportation,e 60-80c,2283.52,56596.48,4.03,official_settlement_x512
+Transportation,f 80-95c,26204.16,279459.84,9.38,official_settlement_x512
+Transportation,g 95c+,-22947.84,77731.84,-29.52,official_settlement_x512
+World,a <5c,-8811.52,8811.52,-100.0,official_settlement_x512
+World,b 5-20c,93363.2,98124.8,95.15,official_settlement_x512
+World,c 20-40c,-15001.6,71833.6,-20.88,official_settlement_x512
+World,d 40-60c,-73400.32,169144.32,-43.4,official_settlement_x512
+World,e 60-80c,-95052.8,173388.8,-54.82,official_settlement_x512
+World,f 80-95c,58849.28,480286.72,12.25,official_settlement_x512
+World,g 95c+,26813.44,1371458.56,1.96,official_settlement_x512

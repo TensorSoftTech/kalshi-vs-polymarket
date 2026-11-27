@@ -1,0 +1,1 @@
+Superseded for study prose by fee_by_band.csv (no side split; all seven bands) and fee_by_band_category.csv (exotics vs sports mix). YES/NO takes are identical by construction when banded by price paid: take = 0.07*(1-price_paid).

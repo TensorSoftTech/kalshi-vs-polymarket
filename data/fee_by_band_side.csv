@@ -1,0 +1,15 @@
+band,side,take_pct,fee_usd_x512,stake_usd_x512,fills_x512,note
+0-5c,NO,6.83,5745889.7,84140080.19,28589568,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+0-5c,YES,6.83,42880744.47,627657978.57,77727744,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+20-40c,NO,4.8,80758953.47,1680769786.58,56626176,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+20-40c,YES,4.86,303134391.44,6241076794.74,169179648,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+40-60c,NO,3.46,167399785.49,4843072950.57,86724608,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+40-60c,YES,3.49,408392569.64,11694805913.24,183710208,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+5-20c,NO,6.05,38284642.9,633031014.2,47638016,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+5-20c,YES,6.11,160902197.82,2632113655.68,142435328,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+60-80c,NO,2.1,110418166.17,5267566703.87,74180608,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+60-80c,YES,2.17,209944843.95,9685591352.53,120669184,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+80-95c,NO,0.84,55468817.54,6624792947.6,65947136,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+80-95c,YES,0.87,69354413.65,7965849950.48,72254464,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+95-100c,NO,0.16,9968244.99,6286440187.6,44242944,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
+95-100c,YES,0.16,8712963.87,5461620981.63,38430208,1/512 sample extrapolated x512; take_pct is formula-exact on sample mix
