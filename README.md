@@ -1,5 +1,7 @@
 # Kalshi vs Polymarket — historical volume study
 
+**Study:** [tensorsoft.tech/research/kalshi-vs-polymarket](https://tensorsoft.tech/research/x402-open-book) · **Research index:** [tensorsoft.tech/research](https://tensorsoft.tech/research)
+
 Fill-level census of the two largest prediction markets through **2026-09-16**.
 
 - `study.md` — the article (starts digestible, gets technical, ends with honest limits)
